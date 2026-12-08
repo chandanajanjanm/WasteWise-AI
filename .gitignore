@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Data and generated models
+/backend/data/
+data/
+*.joblib
+*.pkl
+*.pickle
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

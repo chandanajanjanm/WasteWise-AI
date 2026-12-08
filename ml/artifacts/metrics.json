@@ -1,0 +1,58 @@
+{
+  "models": [
+    {
+      "model": "demand_forecast",
+      "artifact": "C:\\AI_projects\\Machine Learning\\Project_End_to _End\\WasteWise-AI\\ml\\artifacts\\demand_forecast.joblib",
+      "source": "perishable_inventory.csv",
+      "target": "next-day units_sold",
+      "metrics": {
+        "mae": 3.7971266893424036,
+        "rmse": 4.75792541654227,
+        "r2": 0.7381148803831663,
+        "lag_1_baseline_mae": 5.3
+      }
+    },
+    {
+      "model": "expiry_risk",
+      "artifact": "C:\\AI_projects\\Machine Learning\\Project_End_to _End\\WasteWise-AI\\ml\\artifacts\\expiry_risk.joblib",
+      "source": "inventory_batches.csv",
+      "target": "expiry_risk_label",
+      "metrics": {
+        "accuracy": 0.8814814814814815,
+        "balanced_accuracy": 0.8790842153704557,
+        "precision": 0.9125,
+        "recall": 0.8902439024390244,
+        "f1": 0.9012345679012346,
+        "roc_auc": 0.9496088357109986,
+        "majority_class_baseline_accuracy": 0.6074074074074074
+      }
+    },
+    {
+      "model": "food_waste",
+      "artifact": "C:\\AI_projects\\Machine Learning\\Project_End_to _End\\WasteWise-AI\\ml\\artifacts\\food_waste.joblib",
+      "source": "perishable_inventory.csv",
+      "target": "sum of waste_units over the following 7 days",
+      "metrics": {
+        "mae": 11.245714285714286,
+        "rmse": 22.432501930394274,
+        "r2": -0.33567547792724217,
+        "training_mean_baseline_mae": 13.649225736095968,
+        "zero_baseline_mae": 11.245714285714286
+      }
+    },
+    {
+      "model": "discount_recommendation",
+      "artifact": "C:\\AI_projects\\Machine Learning\\Project_End_to _End\\WasteWise-AI\\ml\\artifacts\\discount_recommendation.joblib",
+      "recommendations": "C:\\AI_projects\\Machine Learning\\Project_End_to _End\\WasteWise-AI\\ml\\artifacts\\discount_recommendations.csv",
+      "source": "discount_scenarios_simulated.csv",
+      "target": "estimated_units_sold_simulated",
+      "metrics": {
+        "mae": 2.5274146029113207,
+        "rmse": 5.953545069199804,
+        "r2": 0.930435115906808,
+        "training_mean_baseline_mae": 18.452231249999997
+      },
+      "limitations": "Trained on simulated scenarios; not real customer response evidence."
+    }
+  ]
+}
